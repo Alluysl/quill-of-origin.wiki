@@ -2,7 +2,7 @@ Anyone with a power of the scribe power type described below will see messages l
 
 Chat books don't fill past 100 pages, can be put and read on lecterns as well as from hands (like signed books can), and can be copied by crafting them with book and quill (just like signed books).
 
-If the `copiesStayChatBooks` gamerule, which is false by default, is true, copies chat books will also be chat books and continue logging messages, otherwise they'll be signed books.
+If the `copiesStayChatBooks` gamerule, which is false by default, is true, copies of chat books will also be chat books and continue logging messages, otherwise they'll be signed books.
 
 ## Data-driven fields
 
