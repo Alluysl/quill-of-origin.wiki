@@ -18,7 +18,10 @@ Field | Type | Default value | Description
 `inventory` | Boolean | false | Whether to log into books held in the rest of the inventory (armor excluded)
 `message_condition` | Message condition | *Optional* | If set, the message will only be logged if it fits the condition
 
-Accepts usual entity conditions.
+Accepts:
+- the usual `condition`
+- an `entity_action` that triggers on the player if a message has been logged into at least one chat book [1.1.0+]
+- an `item_action` that triggers on each chat book stack into which a message has been logged [1.1.0+]
 
 ### Message conditions
 - `constant`/`and`/`or` (with `quilloforigin` namespace, not `origins`)
