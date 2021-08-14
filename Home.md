@@ -16,12 +16,10 @@ Field | Type | Default value | Description
 `offhand` | Boolean | true | Whether to log into books held in the off-hand
 `hotbar` | Boolean | false | Whether to log into books in the rest of the hotbar
 `inventory` | Boolean | false | Whether to log into books held in the rest of the inventory (armor excluded)
+`entity_action` | Entity action | *Optional* | Triggers on the player if a message has been logged into at least one chat book [1.1.0+]
+`item_action` | Item action | *Optional* | Triggers on each chat book stack into which a message has been logged [1.1.0+]
 `message_condition` | Message condition | *Optional* | If set, the message will only be logged if it fits the condition
-
-Accepts:
-- the usual `condition`
-- an `entity_action` that triggers on the player if a message has been logged into at least one chat book [1.1.0+]
-- an `item_action` that triggers on each chat book stack into which a message has been logged [1.1.0+]
+`condition` | Entity condition | *Optional* | The usual power condition
 
 ### Message conditions
 - `constant`/`and`/`or` (with `quilloforigin` namespace, not `origins`)
