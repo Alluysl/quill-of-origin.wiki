@@ -32,8 +32,8 @@ Accepts usual entity conditions.
 - - `tm` (/teammsg, /tm command)
 - - `tellraw` (/tellraw command)
 - - `say` (/say command)
-- - `connect` (player connection message)
-- - `disconnect` (player disconnection message)
+- - `connect` (player connection message, isn't logged for the player that connects)
+- - `disconnect` (player disconnection message, is logged for the player that disconnects)
 - - `advancement` (advancement message)
 - - `public_death` (a death visible to all players (does not concern team deaths when death messages are set to not be shown to the own/enemy team
 - - `pet_death` (death of the player's pet)
